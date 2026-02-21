@@ -1,0 +1,6 @@
+@Cirkula.Api_HostAddress = http://localhost:5245
+
+GET {{Cirkula.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
